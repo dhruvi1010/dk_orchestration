@@ -1,0 +1,15 @@
+# supervisord runtime state (created at run time on each machine)
+run/
+*.sock
+*.pid
+*.log
+
+# local scenario token
+parp_scenario
+
+# python
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
